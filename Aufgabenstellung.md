@@ -1,3 +1,3 @@
-## Aufgabenstellung
+# Aufgabenstellung
 
-# Erstellung eines Data Warehouse mit einem Business Intelligence Dashboard
+### Erstellung eines Data Warehouse mit einem Business Intelligence Dashboard
